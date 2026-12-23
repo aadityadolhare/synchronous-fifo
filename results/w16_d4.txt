@@ -1,0 +1,30 @@
+Yosys 0.72+34   |   w16_d4   |   Selected terminal output
+
+Checking module sync_fifo...
+Found and reported 0 problems.
+
+=== sync_fifo ===
+
++----------Local Count, excluding submodules.
+        |
+       74 wires
+      207 wire bits
+       17 public wires
+      111 public wire bits
+        9 ports
+       41 port bits
+      164 cells
+        4   $_ANDNOT_
+        7   $_AND_
+       64   $_DFFE_PP_
+       49   $_MUX_
+        2   $_NAND_
+        1   $_NOR_
+        6   $_NOT_
+        1   $_ORNOT_
+        3   $_OR_
+       23   $_SDFFE_PP0P_
+        2   $_XNOR_
+        2   $_XOR_
+
+End of script. Logfile hash: 85d6817a9f

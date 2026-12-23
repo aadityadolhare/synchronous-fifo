@@ -1,0 +1,2 @@
+PASS FIFO width=8 depth=16 | 1121 checked cycles incl. 1000 random
+PASS FIFO width=16 depth=4 | 1037 checked cycles incl. 1000 random

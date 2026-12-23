@@ -1,0 +1,15 @@
+# Config A uses the default parameters.
+read_verilog rtl/sync_fifo.v
+synth -top sync_fifo
+check -assert
+stat
+write_json build/w8_d16.json
+
+# Start over so the second synthesis uses the original parameterized RTL.
+design -reset
+read_verilog rtl/sync_fifo.v
+chparam -set WIDTH 16 -set DEPTH 4 sync_fifo
+synth -top sync_fifo
+check -assert
+stat
+write_json build/w16_d4.json
